@@ -1,0 +1,39 @@
+/* Fondo navbar */
+.bg-secondary {
+  background-color: #8e44ad !important;
+}
+
+/* Footer */
+.copyright {
+  background-color: #6c3483;
+}
+
+/* Header principal */
+.bg-primary {
+  background-color: #e84393 !important;
+}
+
+/* Botones principales */
+.btn.bg-primary {
+  background-color: #ff4d6d !important;
+  border: none;
+}
+.btn.bg-primary:hover {
+  background-color: #ffb6c1 !important;
+  color: #2c2c2c !important;
+}
+
+/* Texto y estilos */
+nav {
+  font-weight: 700;
+}
+body {
+  background-color: #f8f0fc;
+  color: #2c2c2c;
+}
+
+/* Imágenes de productos */
+.img-card {
+  height: 18vw;
+  object-fit: cover;
+}
