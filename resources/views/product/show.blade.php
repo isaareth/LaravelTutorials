@@ -11,14 +11,15 @@
     </div>
     <div class="col-md-8">
       <div class="card-body">
-        <h5 class="card-title" 
-    @if($viewData["product"]["price"] > 100) style="color: pink;" @endif>
-   {{ $viewData["product"]["name"] }}
-	</h5>
-        <p class="card-text">{{ $viewData["product"]["description"] }}</p>
-	<p class="card-text">
-       <strong>Price:</strong> ${{ $viewData["product"]["price"] }}
-    	</p>
+        <h5 class="card-title">
+          {{ $viewData["product"]["name"] }}
+        </h5>
+        <p class="card-text">Price: {{ $viewData["product"]["price"] }}</p>
+
+        <h6>Comments:</h6>
+        @foreach($viewData["product"]->comments as $comment)
+          - {{ $comment->getDescription() }} <br>
+        @endforeach
       </div>
     </div>
   </div>
